@@ -1,1 +1,3 @@
 ### TBD
+
+matti.lahti@protacon.fi;ville.tormala@solteq.com;petri.rosenstrom@digia.fi;jaakko.salonen@digia.fi;antti.vartiainen@digia.fi;kimmo.valkonen@etteplan.com;arto.juvonen@aitiofiland.com;tero.kadenius@flowa.fi;harri.valkonen@aidon.fi;timo.saukonoja@combitech.com;joni.borstrom@pengon.fi;Kari.liuska@etteplan.com;timo.majala@nodeon.com;tero.maaniemi@telia.fi;jarkko.tuomala@sc5.fi;kalle.makela@tieto.com;sami.korhonen@ixonos.com;pasi.aho@airbusdefence.com;jukka.laurimaa@koodain.fi;Tommi.korteikko@soikea.fi;Anssi.kuoppala@soikea.fi;jaakko.leppanen@qvantel.fi;heikki.paananen@qvatel.com;sami.dadu@qvantel.com;
