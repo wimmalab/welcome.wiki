@@ -1,6 +1,5 @@
 OTSIKKO: Tervetuloa tutustumaan JAMKin WIMMA Lab (a.k.a Challenge Factory) toimintaan!
 
-VIESTI:
 
 Moi!
 
@@ -13,7 +12,8 @@ Haluatko tutustua tuleviin osaajiien paremmin? [Lähde sponsoriksi?](https://git
 Terveisin,
 Marko "NarsuMan" Rintamäki ja Lauri Mäkinen
 
-
+* http://wimmalab.github.io
+ 
 
 
 
